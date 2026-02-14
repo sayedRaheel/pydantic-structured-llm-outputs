@@ -395,6 +395,7 @@ print(f"Category: {response.category}")  # Guaranteed to match Literal values
 - [Pydantic Documentation](https://docs.pydantic.dev/)
 - [Instructor Documentation](https://jxnl.github.io/instructor/)
 - [pydantic_ai Documentation](https://ai.pydantic.dev/)
+- [DeepLearning.AI - Pydantic for LLM Workflows Course](https://learn.deeplearning.ai/courses/pydantic-for-llm-workflows/lesson/552uz/hands-on-project-introduction-video) - Comprehensive course on using Pydantic with LLMs
 
 ---
 
